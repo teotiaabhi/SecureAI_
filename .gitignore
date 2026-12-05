@@ -39,3 +39,44 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Logs and temporary files
+*.log
+src/tmpclaude-*-cwd
+
+# Local context and editor files
+CONTEXT.TXT
+@'
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node generated files
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Logs and temporary files
+*.log
+**/tmpclaude-*-cwd
+
+# Local editor and private context
+.vscode/
+CONTEXT.TXT
+'@ | Add-Content .gitignore
+# Generated SecureAI scan reports
+backend/secureai-report.json
